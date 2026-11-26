@@ -8,4 +8,4 @@ Cerințe pentru a rula BibleShow:
   * `media/` — imagini, GIF-uri, video (mp4, webm, ogv, mkv, mov) și logo-uri
   * `settings.json` — salvarea automată a setărilor, temelor și tranzițiilor
 - Browser și rețea: un browser modern (Chrome, Edge, Firefox etc.) la `http://127.0.0.1:8000` (panou control) și `http://127.0.0.1:8000/live` (proiecție); portul implicit este 8000 (schimbabil cu `PORT=...`)
-- Pornire rapidă: `python3 bibleshow_0.6-v6.py` (sau `PORT=8001 python3 bibleshow_0.6-v6.py --no-tui` pentru loguri/debug fără TUI)
+- Pornire rapidă: `python3 bibleshow_0.7.py` (sau `PORT=8001 python3 bibleshow_0.7.py --no-tui` pentru loguri/debug fără TUI)
