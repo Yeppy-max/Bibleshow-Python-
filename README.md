@@ -37,7 +37,7 @@
 
 ## Instalare și pornire rapidă
 
-1. Mergi la pagina de **[Releases](https://github.com/Yeppy-max/Bibleshow-Python/releases)** și descarcă cea mai recentă versiune a aplicației.
+1. Mergi la pagina de **[Releases](https://github.com/Yeppy-max/Scriptora/releases/tag/Testing)** și descarcă cea mai recentă versiune a aplicației.
 2. Dezarhivează arhiva descărcată (dacă este în format `.zip`).
 3. Pornește aplicația și folosește direct interfața (GUI) din browser.
 
