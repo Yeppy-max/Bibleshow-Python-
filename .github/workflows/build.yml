@@ -1,0 +1,30 @@
+name: Build aplicații
+on:
+  workflow_dispatch:        # pornești manual din tab-ul Actions
+  push:
+    tags: ['v*']            # sau automat când creezi un tag (ex. v1.0.0)
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-22.04, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install flask pyinstaller
+      - run: npm install --save-dev electron electron-builder
+      - run: npm run server
+      - run: npm run dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scriptona-${{ matrix.os }}
+          path: |
+            dist/*.AppImage
+            dist/*.exe
+            dist/*.dmg
+          if-no-files-found: error
