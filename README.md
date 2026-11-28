@@ -5,7 +5,7 @@
 <h1 align="center">BibleShow</h1>
 
 <p align="center">
-  Aplicație pentru proiecție biblică în browser, cu panou de control și fereastră separată de prezentare.
+  Aplicație cu interfață grafică (GUI) în browser pentru proiecție biblică, cu panou de control și fereastră separată de prezentare.
 </p>
 
 ---
@@ -28,7 +28,7 @@
 
 ## Funcționalități principale
 
-* **Panou de control și ecran de proiecție:** rulează local în browser (`http://127.0.0.1:8000` pentru control și `http://127.0.0.1:8000/live` pentru proiecție, pe portul implicit `8000`).
+* **Interfață direct în browser (GUI):** panoul de control (`http://127.0.0.1:8000`) și ecranul de proiecție (`http://127.0.0.1:8000/live`) rulează direct în browser pe portul implicit `8000`.
 * **Suport media și logo:** foldere și fișiere pentru imagini, GIF-uri, video (`mp4`, `webm`, `ogg`, `mkv`, `mov`) și logo.
 * **Setări persistente:** salvare automată în `settings.json` pentru setări, teme și tranziții.
 * **Fișiere biblice:** suport pentru fișiere JSON sau format Zefania (`book-chapter-verse`) în folder, cu pornire în mod DEMO dacă lipsește un fișier valid.
@@ -37,10 +37,9 @@
 
 ## Instalare și pornire rapidă
 
-1. Mergi la pagina de **[Releases](https://github.com/Yeppy-max/Bibleshow-Python/releases)** și descarcă cea mai recentă versiune a aplicației pentru sistemul tău de operare.
-2. Dezarhivează fișierul descărcat (dacă este în format `.zip`).
-3. Rulează executabilul **BibleShow**.
-4. Deschide browserul și accesează:
+1. Mergi la pagina de **[Releases](https://github.com/Yeppy-max/Bibleshow-Python/releases)** și descarcă cea mai recentă versiune a aplicației.
+2. Dezarhivează arhiva descărcată (dacă este în format `.zip`).
+3. Pornește aplicația, iar interfața (GUI) va funcționa direct în browser la:
    * **Panou de control:** `http://127.0.0.1:8000`
    * **Ecran de proiecție:** `http://127.0.0.1:8000/live`
 
