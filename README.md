@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Scriptona Logo" width="340" />
+  <img src="build/icon.png" alt="Scriptona Logo" width="340" />
 </p>
 
 <h1 align="center">Scriptona</h1>
