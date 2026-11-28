@@ -87,8 +87,8 @@ Pe unele sisteme (ex. Ubuntu 24.04) poate fi nevoie de `libfuse2` sau de pornire
 **Cerințe:** Node.js 18+, Python 3.8+ (recomandat 3.10–3.13), Flask.
 
 ```bash
-git clone https://github.com/Yeppy-max/Scriptora.git
-cd Scriptora   # sau folderul proiectului Scriptona
+git clone https://github.com/Yeppy-max/Scriptona.git
+cd Scriptona   # sau folderul proiectului Scriptona
 pip install flask
 npm install --save-dev electron electron-builder
 npm start
