@@ -2,7 +2,7 @@
   <img src="assets/logo.png" alt="BibleShow Logo" width="340" />
 </p>
 
-<h1 align="center">BibleShow</h1>
+<h1 align="center">Scriptona</h1>
 
 <p align="center">
   Aplicație cu interfață grafică (GUI) în browser pentru proiecție biblică, cu panou de control și ecran de prezentare.
