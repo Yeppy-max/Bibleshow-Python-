@@ -1,0 +1,8 @@
+node_modules/
+dist/
+server-dist/
+build/bibleshow-server/
+*.spec
+__pycache__/
+.venv/
+.wine-py/
