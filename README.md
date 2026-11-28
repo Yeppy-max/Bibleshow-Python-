@@ -13,7 +13,7 @@
 ## Showcase
 
 <p align="center">
-  <img src="assets/showcase.gif" alt="BibleShow Demo" width="760" />
+  <img src="assets/show_case.mp4" alt="BibleShow Demo" width="760" />
 </p>
 
 <!-- Opțional, dacă ai un video pe YouTube sau Issue/Release:
