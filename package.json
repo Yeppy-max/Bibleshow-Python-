@@ -1,0 +1,53 @@
+{
+  "name": "scriptona",
+  "productName": "Scriptona",
+  "version": "1.0.0",
+  "description": "Proiecție de versete biblice – Scriptona",
+  "main": "main.js",
+  "author": {
+    "name": "Groza",
+    "email": "grozaalex507@gmail.com"
+  },
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "server": "pyinstaller --noconfirm --onefile --name bibleshow-server --distpath server-dist server/bibleshow.py",
+    "dist": "electron-builder --publish never"
+  },
+  "build": {
+    "appId": "ro.scriptona.app",
+    "productName": "Scriptona",
+    "files": [
+      "main.js",
+      "package.json",
+      "build/icon.png"
+    ],
+    "extraResources": [
+      {
+        "from": "server-dist/",
+        "to": "."
+      }
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Utility",
+      "icon": "build/icon.png"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.png"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.utilities",
+      "icon": "build/icon.png"
+    }
+  }
+}
