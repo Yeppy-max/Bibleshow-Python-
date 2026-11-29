@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="build/icon.png" alt="Scriptona Logo" width="340" />
+  <img src="build/icon.png" alt="Scriptora Logo" width="340" />
 </p>
 
-<h1 align="center">Scriptona</h1>
+<h1 align="center">Scriptora</h1>
 
 <p align="center">
   Aplicație desktop pentru proiecție de versete biblice:<br/>
